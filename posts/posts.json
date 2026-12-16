@@ -1,5 +1,5 @@
 {
-  "siteUrl": "https://example.com",
+  "siteUrl": "https://digitalmarketingservice-ten.vercel.app",
   "posts": [
     {
       "slug": "aeo-geo-guide",
@@ -9,7 +9,7 @@
       "date": "2026-12-15",
       "excerpt": "People now get answers from AI Overviews, ChatGPT and Gemini before they ever click a link. Here is what AEO and GEO mean and where to start.",
       "status": "published",
-      "body": "People increasingly get answers from AI Overviews, ChatGPT and Gemini before they click a single link. That is why two newer terms matter alongside classic SEO.\n\n**AEO (Answer Engine Optimization)** means structuring your content so search engines and assistants can lift a direct answer from it, such as featured snippets and voice answers.\n\n**GEO (Generative Engine Optimization)** means making your brand and pages more likely to be used and cited when AI tools write an answer.\n\n## Where to start\n\n- Use clear question-style headings and answer them in the first sentence or two.\n- Keep your business name, services and contact details consistent everywhere.\n- Add structured data where it genuinely applies.\n- Publish original, trustworthy content.\n\nNo one can guarantee a citation from an AI tool, but strong SEO fundamentals and clear answers improve your chances.",
+      "body": "### People increasingly get answers from AI Overviews, ChatGPT and Gemini before they click a single link. That is why two newer terms matter alongside classic SEO.\n### \n**AEO (Answer Engine Optimization)** means structuring your content so search engines and assistants can lift a direct answer from it, such as featured snippets and voice answers.\n\n**GEO (Generative Engine Optimization)** means making your brand and pages more likely to be used and cited when AI tools write an answer.\n\n## Where to start\n\n- Use clear question-style headings and answer them in the first sentence or two.\n- Keep your business name, services and contact details consistent everywhere.\n- Add structured data where it genuinely applies.\n- Publish original, trustworthy content.\n\nNo one can guarantee a citation from an AI tool, but strong SEO fundamentals and clear answers improve your chances.",
       "id": "p1"
     },
     {
