@@ -118,6 +118,39 @@ h3.pill{margin:0}
 .svc__card:hover img{transform:rotate(-6deg) scale(1.1)}
 .svc__card h3{font-size:1rem;font-weight:700;line-height:1.3;color:var(--teal)}
 
+
+/* certificates below expertise cards */
+.certificates{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:center;
+  gap:22px;
+  margin:34px auto 0;
+  width:100%;
+  max-width:760px;
+}
+.certificates img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:270px;
+  margin:0 auto;
+  object-fit:contain;
+  border-radius:10px;
+  box-shadow:var(--sh);
+}
+@media (max-width:600px){
+  .certificates{
+    grid-template-columns:1fr;
+    max-width:420px;
+    gap:18px;
+    margin-top:28px;
+  }
+  .certificates img{
+    max-height:none;
+  }
+}
+
 /* projects */
 .proj__head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:40px}
 .proj__lead{max-width:360px;border-left:3px solid var(--orange);padding-left:18px;font-size:1.1rem;color:var(--ocean)}
