@@ -321,3 +321,32 @@ li:hover>.ic,.ps__card:hover .ic{transform:scale(1.1) rotate(-5deg)}
   .reveal{opacity:1;transform:none}
   .bg-bars .draw{stroke-dashoffset:0}
 }
+.about__services {
+  grid-column: 2 / -1; /* Aligns under the middle text column and right tools column */
+  margin-top: 2rem;
+  padding-left: 1.25rem;
+  border-left: 3px solid #f08a4b; /* Matches the orange accent line */
+}
+
+.about__services-title {
+  margin: 0 0 0.6rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0b222a; /* Dark slate/navy heading color */
+}
+
+.about__services-text {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.65;
+  color: #1f333a;
+  max-width: 78ch;
+}
+
+/* Stack cleanly on smaller screens */
+@media (max-width: 900px) {
+  .about__services {
+    grid-column: 1 / -1;
+    margin-top: 1.5rem;
+  }
+}
